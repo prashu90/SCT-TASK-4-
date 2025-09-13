@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Web App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrapper">
+    <div class="container">
+      <h1>✨ To-Do App</h1>
+
+      <!-- Progress Bar -->
+      <div id="progressContainer">
+        <div id="progressBar"></div>
+      </div>
+      <p id="progressText">0 of 0 tasks completed</p>
+
+      <!-- Input Section -->
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter a task...">
+        <input type="datetime-local" id="taskDate">
+        <button id="addTaskBtn">➕ Add Task</button>
+      </div>
+
+      <!-- Task List -->
+      <ul id="taskList"></ul>
+
+      <button id="clearAllBtn">🧹 Clear All Tasks</button>
+    </div>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
